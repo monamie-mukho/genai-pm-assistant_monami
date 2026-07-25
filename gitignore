@@ -1,0 +1,38 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+ENV/
+
+# --- PyCharm / JetBrains ---
+.idea/
+
+# --- macOS ---
+.DS_Store
+
+# --- Environment variables / secrets ---
+.env
+*.env
+*api_key*
+*apikey*
+
+# --- Generated output files from pm_assistant.py ---
+meeting_minutes.md
+status_summary.md
+risk_register.md
+stakeholder_messages.md
+retro_themes.md
+
+# --- Logs ---
+*.log
